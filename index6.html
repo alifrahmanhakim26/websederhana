@@ -1,0 +1,113 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jadwal Minggu Genap</title>
+</head>
+<style>
+    li {
+      list-style: none;
+    }
+
+    .container {
+      width: 200px;
+      height: 150px;
+      border: 2px solid black;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      border-radius: 15%;
+      background-color: #c2f6ff;
+      padding-top: 25px;
+      font-size: 25px;
+      position: relative;
+    }
+    ul {
+	display : flex;
+	justify-content : center;
+	align-items : center;
+	margin : 0;
+	min-height : 100px;
+    padding: 10%;
+    display: flex;
+    gap: 15px;
+	}
+
+    body {
+    background: linear-gradient( 135deg, #6fc3f7, #c2fdff);
+    }
+
+    h1 {
+    padding-top: 30px;
+    }
+
+    .buka-link {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 5px 15px;
+    font-size: 18px;
+    border: 2px solid black;
+    background: linear-gradient( 135deg, #6fc3f7, #c2fdff);
+    border-radius: 6px;
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+    }
+
+    .buka-link:hover {
+    background: gray;
+	color: white;
+    }
+
+    .tombol {
+	background: linear-gradient( 135deg, #6fc3f7, #c2fdff);
+	color: black;
+    border: 2px solid black;
+	padding: 10px 20px;
+	text-decoration: none;
+	border-radius: 6px;
+    position: absolute;
+    top: 70%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    }
+
+    .tombol:hover {
+    background: gray;
+	color: white;
+    }
+</style>
+<body>
+     <h1><center>Jadwal Minggu Genap PPLG-X-2</center></h1>
+    <ul>
+         <li>
+            <div class="container" style="background-color: #072d44; color: f6fafd;">Senin 
+            <a href="index12.html" class="buka-link"> Buka </a>
+            </div>
+        </li>
+        <li>
+            <div class="container" style="background-color: #1a3d63; color: #b3cfe5;">Selasa 
+            <a href="index10.html" class="buka-link"> Buka </a>
+            </div>
+        </li>
+         <li>
+            <div class="container" style="background-color: #4a7fa7;">Rabu
+            <a href="index8.html" class="buka-link"> Buka </a>
+            </div>
+        </li>
+        <li>
+            <div class="container" style="background-color: #b3cfe5; color: #1a3d63;">Kamis
+            <a href="index4.html" class="buka-link"> Buka </a>
+            </div>
+        </li>
+         <li>
+            <div class="container" style="background-color: #f6fafd; color: #072d44;">Jumat
+            <a href="index2.html" class="buka-link"> Buka </a>
+            </div>
+        </li>
+    </ul>
+    <a href="index.html" class="tombol">Kembali</a>
+</body>
+</html>
